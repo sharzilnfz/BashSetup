@@ -1,0 +1,11 @@
+# Backups
+.dotfiles_backup/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+*.swp
+*.swo
+*~
